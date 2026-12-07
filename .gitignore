@@ -11,4 +11,3 @@ dist-ssr
 __unconfig*
 todos.json
 .vercel
-config.bat
